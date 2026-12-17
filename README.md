@@ -14,7 +14,7 @@ VisiLang explores how typed computations can be expressed through machine-readab
 
 ## Domain Representation Algebra — the maths underneath
 DRA studies **which relationships survive when the same object or calculation changes representation** — drawing, graph, matrix, tensor — and what an observer must measure to recover what was lost. It's early, open research: established results and open questions are kept clearly separate.
-→ [Interactive edition](https://trickaay.github.io/index.html/) · [Repository](https://github.com/Trickaay/Domain-Representation-Algebra)
+→ [Interactive edition](https://trickaay.github.io/index.html) · [Repository](https://github.com/Trickaay/Domain-Representation-Algebra)
 
 ## Relativity — VisiLang you can fly
 A live Solar System gravity simulator that runs VisiLang kernels on the GPU. Fly between planets, change the Sun's mass, and open the pipeline inspector to see the VisiLang source, typed IR and generated shader behind the view — with a built-in check comparing the GPU result against a double-precision CPU calculation.
