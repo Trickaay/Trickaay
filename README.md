@@ -1,42 +1,37 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=110&section=header" width="100%">
+  <img src="cross.svg" alt="Cross Dynamics" width="46">     Hi, I'm Richard — Cross Dynamics
 
+**I'm building VisiLang: a language for expressing computation so you can inspect what it means — not just run it. Underneath it is Domain Representation Algebra, the maths of what's preserved when something changes representation.**
 
->
-<h1 align="center">👋 Hi, I'm Richard 👨🏻‍💻</h1>
+I'm a Computing student at The Open University. My work brings together language design, mathematical research and tools that make information easier to work with.
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?lines=Student+%40+the+Open+University;Graphics+%26+GPU+Programming;Computational+Physics;Compiler%2FDSL+Design&font=Fira%20Code&center=true&width=440&height=45&color=58A6FF&vCenter=true&size=22">
-</p>
+## VisiLang — the language
+VisiLang explores how typed computations can be expressed through machine-readable, textual and visual forms, so a computation is easy to inspect: what its inputs mean, which operation is applied, and what the result represents. The first public release brings together:
+- **An executable mathematical reference** — defined operations, assumptions and examples.
+- **A compiler and runtime** — a typed intermediate representation that lowers to GLSL / SDL3-GPU, developed from earlier Python-hosted DSL work.
+- **A small standalone typed language** on the same foundation.
 
-## What I build
+*Repository and the Cross Dynamics portal will be linked here with the first public release.*
 
-I'm currently focused on **[Relativity](https://github.com/Trickaay/relativity)** — a from-scratch physics-simulation and rendering project. The centerpiece is a small compiler for a Python-like kernel DSL that targets SDL3's new GPU API (compute *and* graphics shaders), proving a real shader pipeline can run alongside pygame's legacy 2D drawing in the same frame. It includes:
+## Domain Representation Algebra — the maths underneath
+DRA studies **which relationships survive when the same object or calculation changes representation** — drawing, graph, matrix, tensor — and what an observer must measure to recover what was lost. It's early, open research: established results and open questions are kept clearly separate.
+→ [Interactive edition](https://trickaay.github.io/Domain-Representation-Algebra/) · [Repository](https://github.com/Trickaay/Domain-Representation-Algebra)
 
-- A hand-written lexer/parser/GLSL-codegen compiler, proven on a real GPU BVH build-and-traverse pipeline (Karras binary-radix trees, a stable parallel radix sort, primary-ray traversal)
-- Procedurally rendered planets with real physically-based shading: altitude-banded biome coloring, ray-marched Rayleigh/Mie atmospheric scattering, and photosphere granulation on the sun
-- 
-I'm currently studying Computing at the Open University, building this project alongside my coursework.
+## Relativity — VisiLang you can fly
+A live Solar System gravity simulator that runs VisiLang kernels on the GPU. Fly between planets, change the Sun's mass, and open the pipeline inspector to see the VisiLang source, typed IR and generated shader behind the view — with a built-in check comparing the GPU result against a double-precision CPU calculation.
+→ [Repository](https://github.com/Trickaay/relativity)
 
-## Technologies
+## i-have-neurodivergence — information by choice
+A browser picker and optional assistant skills for expressing communication preferences: the wording, amount of information, number of choices and pacing that suit you. No diagnosis or programming needed.
+→ [Try the picker](https://trickaay.github.io/i-have-neurodivergence/) · [Repository](https://github.com/Trickaay/i-have-neurodivergence)
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white">
-  <img src="https://img.shields.io/badge/GLSL%20%2F%20Shaders-3776AB?style=for-the-badge&logo=opengl&logoColor=white">
-  <img src="https://img.shields.io/badge/SDL3-black?style=for-the-badge">
-  <img src="https://img.shields.io/badge/pygame-3776AB?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Taichi-EE4C2C?style=for-the-badge">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white">
-</p>
+## How I work
+I develop ideas through small examples, reference implementations and reproducible checks, and I keep implemented behaviour, experimental results and open research questions clearly identified.
 
-## GitHub stats
+## Collaborate
+Contributions that make the work clearer or more useful are welcome:
+- A small example someone else can reproduce.
+- An explanation or visual that makes an idea easier to follow.
+- A bug report with an input and the expected behaviour.
+- A mathematical counterexample that exposes a missing assumption.
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Trickaay&show_icons=true&theme=default&hide_border=true">
-  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=Trickaay&hide_border=true">
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Trickaay&layout=compact&hide_border=true">
-</p>
+Where this is heading. I intend for the core mathematics and language to stay free to use and vendor-neutral across research and industry. My long-term goal is an independent, non-profit foundation for DRA and VisiLang — open governance, no exclusive vendor control. The foundation is **proposed, not yet formed**: I currently maintain the work myself. If that direction resonates with you — open governance, research stewardship, early contribution, or simply following the journey — please get in touch.
