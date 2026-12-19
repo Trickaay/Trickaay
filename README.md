@@ -9,7 +9,7 @@ VisiLang explores how typed computations can be expressed through machine-readab
 - **An executable mathematical reference** — defined operations, assumptions and examples.
 - **A compiler and runtime** — a typed intermediate representation that lowers to GLSL / SDL3-GPU, developed from earlier Python-hosted DSL work.
 - **A small standalone typed language** on the same foundation.
- [Interactive edition](https://trickaay.github.io/visilang.html) · [Repository](https://github.com/Trickaay/visilang)
+ [Interactive edition](https://trickaay.github.io/visilang/index.html) · [Repository](https://github.com/Trickaay/visilang)
 *Repository and the Cross Dynamics portal will be linked here with the first public release.*
 
 ## Domain Representation Algebra — the maths underneath
