@@ -20,6 +20,12 @@ DRA studies **which relationships survive when the same object or calculation ch
 A live Solar System gravity simulator that runs VisiLang kernels on the GPU. Fly between planets, change the Sun's mass, and open the pipeline inspector to see the VisiLang source, typed IR and generated shader behind the view — with a built-in check comparing the GPU result against a double-precision CPU calculation.
 → [Repository](https://github.com/Trickaay/relativity)
 
+## Asp- Agent State Protocol
+
+Model Context Protocol (MCP) is now the common way an agent reaches its tools. It is a fine transport — but it says nothing about sequence. Every tool is visible at once, in every situation. The agent holds the whole map and has to remember where it is on it.
+ASP adds the missing layer. It is an ordinary MCP server, so any MCP-speaking agent already knows how to talk to it — but the only thing it serves is a frame: the current state, its goal, and the handful of tools and transitions that are legal right now.
+→ [Interactive edition](https://trickaay.github.io/asp.html) · [Repository](https://github.com/Trickaay/agent-state-protocol)
+
 ## i-have-neurodivergence — information by choice
 A browser picker and optional assistant skills for expressing communication preferences: the wording, amount of information, number of choices and pacing that suit you. No diagnosis or programming needed.
 → [Try the picker](https://trickaay.github.io/i-have-neurodivergence/) · [Repository](https://github.com/Trickaay/i-have-neurodivergence)
