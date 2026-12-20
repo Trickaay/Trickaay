@@ -18,7 +18,7 @@ DRA studies **which relationships survive when the same object or calculation ch
 
 ## Relativity — VisiLang you can fly
 A live Solar System gravity simulator that runs VisiLang kernels on the GPU. Fly between planets, change the Sun's mass, and open the pipeline inspector to see the VisiLang source, typed IR and generated shader behind the view — with a built-in check comparing the GPU result against a double-precision CPU calculation.
-→ [Repository](https://github.com/Trickaay/relativity)
+→ [Interactive edition]([https://trickaay.github.io/index.html]) . [Repository](https://github.com/Trickaay/relativity)
 
 ## Asp- Agent State Protocol
 
